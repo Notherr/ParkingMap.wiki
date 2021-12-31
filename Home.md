@@ -1,4 +1,4 @@
-Welcome to the ParkingMap wiki!
-
+Just Do It ✨
 
 - [RoadMap](https://github.com/Notherr/ParkingMap/wiki/RoadMap)
+- [Thingking](https://github.com/Notherr/ParkingMap/wiki/Thinking)
